@@ -1,6 +1,7 @@
 This is what a package.json file looks like:
 
-```{
+```
+{
   "name": "01-node-ecosystem",
   "version": "0.0.1",
   "description": "this will be sooooo cool",

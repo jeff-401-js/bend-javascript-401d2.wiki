@@ -29,7 +29,7 @@ This is what a package.json file looks like:
   },
   "homepage": "https://github.com/jeff-401-js/lab-1#readme"
 }
-
+```
 Some of the most important parts of this file are:
 
 repository

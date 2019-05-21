@@ -1,4 +1,4 @@
-This is what a packacge.json file looks like:
+This is what a package.json file looks like:
 
 ```{
   "name": "01-node-ecosystem",

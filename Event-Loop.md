@@ -3,7 +3,7 @@ When talking about the event loop you first need to know a couple definitions.
 _and_
 **Call Stack** JS can only do one thing at a time in the order it got it in it records where we are in the current list of operations.
 _and_
-**Callback Queue** A JavaScript runtime uses a message queue, which is a list of messages to be processed. Each message has an associated function which gets called in order to handle the message.
+**Task Queue** A JavaScript runtime uses a message queue, which is a list of messages to be processed. Each message has an associated function which gets called in order to handle the message.
 
 So what happens is that:
 

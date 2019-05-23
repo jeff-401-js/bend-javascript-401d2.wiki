@@ -10,3 +10,5 @@ So what happens is that:
 The JS starts handling the messages on the queue, starting with the oldest one. To do so, the message is removed from the queue and its corresponding function is called with the message as an input parameter. As always, calling a function creates a new stack for that function's use.
 
 The processing of functions continues until the stack is once again empty; then the event loop will process the next message in the queue and so on and so on.
+
+So it goes ---> Function call or do something ---> task queue ---> Stack ---> gets run ---> ready for next operation

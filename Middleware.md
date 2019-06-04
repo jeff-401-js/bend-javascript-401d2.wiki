@@ -14,7 +14,7 @@ One of the most important things about middleware in Express is the order in whi
 **Most Common Third Party Middleware** --still plenty of others out there as well
 
 **express-session**
-It creates a session middleware with the given options. We will discuss its usage in the Sessions section.
+It creates a session middleware with the given options.
 
 **body-parser**
 This is used to parse the body of requests which have payloads attached to them. To mount body parser, we need to install it using npm install --save body-parser and to mount it, include the following lines in your index.js −

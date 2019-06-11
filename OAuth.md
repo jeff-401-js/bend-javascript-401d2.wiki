@@ -4,6 +4,8 @@ OAuth is an open standard for access delegation, commonly used as a way for Inte
 
 Generally, OAuth provides to clients a "secure delegated access" to server resources on behalf of a resource owner. It specifies a process for resource owners to authorize third-party access to their server resources without sharing their credentials. Designed specifically to work with Hypertext Transfer Protocol (HTTP), OAuth essentially allows access tokens to be issued to third-party clients by an authorization server, with the approval of the resource owner. The third party then uses the access token to access the protected resources hosted by the resource server.
 
+![](https://developers.google.com/accounts/images/webflow.png)
+
 **Roles**
 
 **The Third-Party Application: "Client"**
